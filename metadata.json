@@ -1,0 +1,5 @@
+{
+  "name": "Horologe",
+  "description": "A high-performance study organizer that creates customized 12-hour productive daily routines using AI, tracking progress with GitHub-style heatmaps and performance scoring.",
+  "requestFramePermissions": []
+}
